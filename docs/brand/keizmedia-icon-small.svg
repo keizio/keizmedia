@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <title>keizmedia app icon, small sizes</title>
+  <defs>
+    <linearGradient id="tile" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#151a21"/><stop offset="1" stop-color="#0b0e12"/>
+    </linearGradient>
+    <linearGradient id="amber" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f2b45a"/><stop offset="1" stop-color="#d88f2a"/>
+    </linearGradient>
+  </defs>
+
+  <rect x="64" y="64" width="896" height="896" rx="204" fill="url(#tile)"/>
+  <rect x="70" y="70" width="884" height="884" rx="198" fill="none" stroke="#2d3540" stroke-width="8"/>
+
+  <rect x="216" y="236" width="592" height="552" rx="88" fill="url(#amber)"/>
+  <rect x="264" y="284" width="496" height="456" rx="60" fill="#0f1318"/>
+
+  <circle cx="382" cy="400" r="52" fill="#f2b45a"/>
+
+  <path d="M264 628 L412 470 L506 566 L590 464 L760 628 L760 642 A60 60 0 0 1 700 702 L324 702 A60 60 0 0 1 264 642 Z" fill="#dce1e8"/>
+</svg>

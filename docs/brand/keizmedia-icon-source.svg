@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <title>keizmedia app icon</title>
+  <defs>
+    <linearGradient id="tile" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#151a21"/><stop offset="1" stop-color="#0b0e12"/>
+    </linearGradient>
+    <linearGradient id="amber" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f2b45a"/><stop offset="1" stop-color="#d88f2a"/>
+    </linearGradient>
+  </defs>
+
+  <rect x="64" y="64" width="896" height="896" rx="204" fill="url(#tile)"/>
+  <rect x="70" y="70" width="884" height="884" rx="198" fill="none" stroke="#2d3540" stroke-width="8"/>
+
+  <!-- second frame behind: batch -->
+  <rect x="316" y="222" width="508" height="468" rx="76" fill="none" stroke="#8a6420" stroke-width="30"/>
+  <rect x="258" y="278" width="508" height="468" rx="76" fill="url(#amber)"/>
+  <rect x="300" y="320" width="424" height="384" rx="50" fill="#0f1318"/>
+
+  <circle cx="402" cy="418" r="42" fill="#f2b45a"/>
+  <path d="M300 646 L424 518 L512 606 L594 512 L724 646 L724 654 A50 50 0 0 1 674 704 L350 704 A50 50 0 0 1 300 654 Z" fill="#dce1e8"/>
+</svg>

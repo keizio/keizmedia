@@ -1,0 +1,23 @@
+{
+  "name": "keizmedia",
+  "short_name": "keizmedia",
+  "description": "Bulk image and video converter, resizer and compressor for macOS",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0b0e11",
+  "theme_color": "#0b0e11",
+  "icons": [
+    {
+      "src": "/brand/keizmedia-icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/brand/keizmedia-icon-512-square.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
